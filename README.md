@@ -1,6 +1,6 @@
 # Autoencoders & kNN στο CIFAR-100
 
-🇬🇧 [English version](README.md)
+🇬🇧(README.md)
 
 Εργασία για το μάθημα **Βαθιά Μάθηση**: πώς επηρεάζουν τα embeddings ενός autoencoder την απόδοση ενός απλού ταξινομητή.
 
